@@ -1,0 +1,87 @@
+# ------------------------------------------
+# 1. 后端 (Java / Spring Boot / Maven) 忽略项
+# ------------------------------------------
+# 编译输出目录
+target/
+*.class
+
+# Maven 临时与发布产生的日志或打包文件
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 运行时产生的本地日志文件与系统数据（如业务日志、回访记录本地测试图）
+*.log
+logs/
+/uploads/
+/static/uploads/
+
+# 崩溃日志
+hs_err_pid*
+replay_pid*
+
+
+# ------------------------------------------
+# 2. 前端 (Vue 3 / Vite / Node.js) 忽略项
+# ------------------------------------------
+# 依赖包目录（绝对不能提交，通过 npm install 重新拉取）
+node_modules/
+jspm_packages/
+
+# 前端打包输出目录（npm run build 产生的静态资源）
+dist/
+dist-ssr/
+*.local
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 编辑器或打包工具的缓存
+.pnpm-debug.log*
+.eslintcache
+.stylelintcache
+.vite
+.nuxt
+.next
+
+
+# ------------------------------------------
+# 3. IDE 编译器与系统专属专属文件 (通用忽略)
+# ------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+.history/
+*.code-workspace
+
+# 操作系统临时文件
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+uploads/
+.env
+.env.*
+application-local.properties
+*概要设计说明书*.md
+*设计概要说明书*.md
